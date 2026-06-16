@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fertility Assessment | FertilityIQ</title>
+  <meta name="description" content="Answer a few simple questions and receive personalized next-step guidance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="index.html"><span>♡</span><div><b>FertilityIQ</b><small>Data. Insights. Better Outcomes.</small></div></a>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="nav">
+<a href="fertility-basics.html">Fertility Basics</a>
+<a href="trying-to-conceive.html">Trying to Conceive</a>
+<a href="treatments.html">Treatments</a>
+<a href="womens-health.html">Women’s Health</a>
+<a href="resources.html">Resources</a>
+<a href="about.html">About Us</a>
+</nav>
+  <div class="nav-actions"><a class="ghost" href="signin.html">Sign in</a><a class="btn primary" href="assessment.html">Fertility Assessment</a></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <span class="eyebrow">Evidence-based • Expert-reviewed • Secure</span>
+    <h1>Start your private fertility assessment.</h1>
+    <p>Answer a few simple questions and receive personalized next-step guidance.</p>
+    <div class="hero-actions"><a class="btn primary" href="assessment.html">Start Your Assessment →</a><a class="btn secondary" href="resources.html">Explore Resources</a></div>
+    <div class="trust-row"><span>✓ Evidence-Based Content</span><span>✓ Reviewed by Experts</span><span>✓ Your Data is Secure</span></div>
+  </div>
+  <div class="hero-card">
+    <div class="score-card"><p>Fertility Score</p><strong>78</strong><span>/100</span><small>Good</small></div>
+    <div class="mini-card"><b>Key Factors</b><p>Age <span>Good</span></p><p>AMH Level <span>Normal</span></p><p>Cycle Regularity <span>Good</span></p></div>
+    <div class="mini-card wide"><b>Optimal Window</b><p>May 12 – May 18</p><div class="chart"></div></div>
+  </div>
+</section>
+
+
+
+<section class="content-grid">
+  <div class="content-main">
+    <h2>Helpful guidance for real decisions</h2>
+    <p>Fertility can feel complex, so this page presents clear educational information in simple language. Content is structured for readability, search visibility, and future CMS publishing.</p>
+    <div class="info-list">
+      <div><b>01</b><span>Expert-reviewed content with plain explanations.</span></div>
+      <div><b>02</b><span>Mobile-first layout with clean cards and fast loading sections.</span></div>
+      <div><b>03</b><span>Built to expand into calculators, dashboards, and personalized tools.</span></div>
+    </div>
+  </div>
+  <aside class="side-card">
+    <h3>Need personalized guidance?</h3>
+    <p>Take a private assessment and get suggested next steps.</p>
+    <a class="btn primary" href="assessment.html">Start Assessment</a>
+  </aside>
+</section>
+
+
+<section class="form-card">
+  <h2>Private Fertility Assessment</h2>
+  <form onsubmit="showAssessment(event)">
+    <label>Age range<select><option>25–30</option><option>31–35</option><option>36–40</option><option>40+</option></select></label>
+    <label>Cycle regularity<select><option>Regular</option><option>Irregular</option><option>Not sure</option></select></label>
+    <label>Main goal<select><option>Understand fertility</option><option>Trying to conceive</option><option>Explore treatments</option></select></label>
+    <button class="btn primary">Generate Sample Result</button>
+    <p id="assessmentResult"></p>
+  </form>
+</section>
+
+
+
+
+<section>
+  <div class="section-title"><h2>Latest expert resources</h2><a href="resources.html">View all articles</a></div>
+  <div class="cards four">
+    <article class="article"><div class="thumb t1"></div><small>Fertility Basics</small><h3>How Your Menstrual Cycle Affects Fertility</h3><p>Simple guidance to understand your cycle and fertile window.</p><span>8 min read</span></article>
+    <article class="article"><div class="thumb t2"></div><small>Trying to Conceive</small><h3>7 Evidence-Based Tips to Improve Your Chances</h3><p>Lifestyle and timing habits that can support conception.</p><span>10 min read</span></article>
+    <article class="article"><div class="thumb t3"></div><small>Treatments</small><h3>IVF Explained: Process, Success Rates & Costs</h3><p>A clear overview of IVF from first consultation to next steps.</p><span>12 min read</span></article>
+    <article class="article"><div class="thumb t4"></div><small>Women’s Health</small><h3>PCOS and Fertility: What You Should Know</h3><p>Understand symptoms, diagnosis and fertility planning.</p><span>9 min read</span></article>
+  </div>
+</section>
+
+<section class="experts">
+  <div><h2>Learn from leading experts</h2><p>Our medical and scientific experts ensure content is accurate, up-to-date and trusted.</p><a class="btn secondary" href="expert-profile.html">Meet Our Experts</a></div>
+  <article><div class="avatar">PS</div><h3>Dr. Priya Sharma</h3><p>Reproductive Endocrinologist</p></article>
+  <article><div class="avatar">JW</div><h3>Dr. James Wilson</h3><p>Fertility Specialist</p></article>
+  <article><div class="avatar">EC</div><h3>Dr. Emily Carter</h3><p>Clinical Embryologist</p></article>
+</section>
+
+<section class="cta">
+  <div><strong>Ready to take control?</strong><p>Start your personalized fertility assessment in just 3 minutes.</p></div>
+  <a class="btn light" href="assessment.html">Start Assessment →</a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="logo"><span>♡</span><div><b>FertilityIQ</b><small>Data. Insights. Better Outcomes.</small></div></div>
+  <div><h4>Knowledge Hub</h4>
+<a href="fertility-basics.html">Fertility Basics</a>
+<a href="trying-to-conceive.html">Trying to Conceive</a>
+<a href="treatments.html">Treatments</a>
+<a href="womens-health.html">Women’s Health</a>
+<a href="resources.html">Resources</a>
+<a href="about.html">About Us</a>
+</div>
+  <div><h4>Resources</h4><a href="tools.html">Guides & Tools</a><a href="resources.html">Articles</a><a href="contact.html">Contact</a></div>
+  <form onsubmit="newsletter(event)"><h4>Stay informed</h4><input placeholder="Enter your email"><button>→</button><p id="newsletterMsg"></p></form>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
